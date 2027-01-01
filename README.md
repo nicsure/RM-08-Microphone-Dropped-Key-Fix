@@ -10,7 +10,7 @@ Radtel have assured me their engineers are looking into this, so the safest and 
 
 - A Radtel RM-08 radio and microphone
 - A small cross head screwdriver
-- A Torx T8 screwdriver
+- A Torx Security T8 screwdriver
 - A thin flat bladed screwdriver or pry tool
 - A computer with a free USB port. I used a Windows PC.
 - A CMSIS-DAP (DAPLink) USB probe with SWD support, around £10 on sites like eBay or Amazon
@@ -24,7 +24,7 @@ Radtel have assured me their engineers are looking into this, so the safest and 
 1. Unplug the microphone from the radio.
 2. Remove the four cross head screws on the back. Two are visible. The other two are underneath the Radtel label at the base, so you will need to peel the label off.
 3. Unclip the back plate. It is clipped on tightly. I couldn't shift it with a plastic spudger and had to lever it up with a thin flat bladed screwdriver. Take care, as it is easy to scuff the plastic.
-4. Remove the five recessed Torx T8 screws underneath.
+4. Remove the five recessed Torx Security T8 screws underneath.
 5. Lift off the back panel. Go gently, as the buttons, button pads and top LED lens may fall out. Keep them somewhere safe for reassembly.
 
 ## Connecting the probe
