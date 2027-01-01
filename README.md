@@ -36,9 +36,9 @@ You can now see the back of the microphone's circuit board. Note the four pads:
 | Pad | Connect to |
 |---|---|
 | DIO (top pad) | DIO / SWDIO on the probe |
-| Ground (next to the top pad) | GND on the probe |
-| CLK (bottom pad) | CLK / SWCLK on the probe |
-| 3.3V (the remaining pad) | **Nothing. Leave it unconnected.** |
+| Ground | GND on the probe |
+| CLK | CLK / SWCLK on the probe |
+| 3.3V (bottom pad) | **Nothing. Leave it unconnected.** |
 
 The microphone gets its power from the radio, so don't connect the probe's 3.3V or 5V pins to anything.
 
