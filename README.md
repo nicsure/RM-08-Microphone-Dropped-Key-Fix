@@ -4,7 +4,7 @@ The RM-08's hand microphone loses some of its key presses, roughly 7 in every 10
 
 Radtel have assured me their engineers are looking into this, so the safest and easiest option is to wait for their solution. However, there is no way to predict how long that will take. For those who don't want to wait, this is how to fix the microphone yourself.
 
-**Please read this first:** you will be opening the microphone and changing its firmware, which you do at your own risk. It may affect your warranty. I have done this successfully on one microphone, and after the fix none of 100 test key presses was lost.
+**Please read this first:** you will be opening the microphone and changing its firmware, which you do at your own risk. It may affect your warranty. I have done this successfully on one microphone, and after the fix no test key presses was lost.
 
 ## What you will need
 
@@ -14,8 +14,10 @@ Radtel have assured me their engineers are looking into this, so the safest and 
 - A thin flat bladed screwdriver or pry tool
 - A computer with a free USB port. I used a Windows PC.
 - A CMSIS-DAP (DAPLink) USB probe with SWD support, around £10 on sites like eBay or Amazon
+  - The one I used was this: https://www.amazon.co.uk/dp/B0HH9751ZX
+  - But any probe with the same specs should work.
 - Three wires, and a way to connect them to the circuit board (see below)
-- The two files attached to this post: **fix_mic.py** and **read_mic.py**
+- The two files in this repository: **fix_mic.py** and **read_mic.py**
 
 ## Opening the microphone
 
@@ -51,7 +53,7 @@ Then, in this order:
 
 ## Preparing the computer
 
-These steps are for Windows, and you only need to do them once.
+These steps are for Windows you will need to adjust them for other OSes like Linux, and you only need to do them once.
 
 1. Create a new folder, such as C:\mic, and save **fix_mic.py** and **read_mic.py** into it.
 2. Open PowerShell from the Start menu and install Python:
