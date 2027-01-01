@@ -44,6 +44,7 @@ The microphone gets its power from the radio, so don't connect the probe's 3.3V 
 
 How you connect to the pads is up to you. You can solder wires to them, or use a pogo pin header or a connection clamp. The connection must stay solid throughout, and no wire should touch a neighbouring pad.
 - If you are buying a pogo pin connector or clamp, get a single row, 4 pin one with 1.27 mm pitch. Leave the pin that lands on the 3.3V pad unconnected.
+- When using a clamp, you will need to remove the PCB fixing screws in order to lift the board out for the clamp to attach to the PCB. Take care doing this as there is a ribbon cable from the PCB to the front panel, you don't want to be pulling on that. Before ordering a clamp, make sure it has enough clearance to reach the pins. The pins on mine were about 10 mm from the edge of the board, but I'd recommend taking your own measurements.
 
 Then, in this order:
 
