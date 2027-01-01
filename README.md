@@ -4,7 +4,7 @@ The RM-08's hand microphone loses some of its key presses, roughly 7 in every 10
 
 Radtel have assured me their engineers are looking into this, so the safest and easiest option is to wait for their solution. However, there is no way to predict how long that will take. For those who don't want to wait, this is how to fix the microphone yourself.
 
-**Please read this first:** you will be opening the microphone and changing its firmware, which you do at your own risk. It may affect your warranty. I have done this successfully on one microphone, and after the fix no test key presses was lost.
+**Please read this first:** you will be opening the microphone and changing its firmware, which you do at your own risk. It may affect your warranty. I have done this successfully on one microphone, and after the fix no key presses were lost.
 
 ## What you will need
 
