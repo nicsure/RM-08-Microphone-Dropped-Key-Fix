@@ -31,7 +31,7 @@ Radtel have assured me their engineers are looking into this, so the safest and 
 
 You can now see the back of the microphone's circuit board. Note the four pads:
 
-[IMAGE: the four pads, marked]
+![PCB Guide Image](guide.jpg)
 
 | Pad | Connect to |
 |---|---|
